@@ -1,0 +1,1 @@
+![](file:///C:/Users/jaro0/Downloads/IMG-20230915-WA0122.jpg)
