@@ -1,1 +1,1 @@
-![](file:///C:/Users/jaro0/Downloads/IMG-20230915-WA0122.jpg)
+[![IMG-20230915-WA0122.jpg](https://i.postimg.cc/TPGKhsmV/IMG-20230915-WA0122.jpg)](https://postimg.cc/dhHsx453)
